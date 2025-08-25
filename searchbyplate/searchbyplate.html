@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search by Plate</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="../image/singleLogo_gehu.jpg" type="image/icon type">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-left">
+            <a href="https://www.gehu.ac.in">
+                <img src="../image/logo_gehu.jpg" alt="College Logo" class="logo">
+            </a>
+            <h1>Search by Plate</h1>
+        </div>
+        <nav class="header-right">
+            <a href="../html.html" class="home-link">Home</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="search-plate-section">
+        <div class="search-option">
+            <h2>Manual Entry</h2>
+            <p>Enter the number plate to find bus details:</p>
+            <input type="text" placeholder="Enter Number Plate" id="manualPlateInput">
+            <button onclick="searchManual()">Search</button>
+        </div>
+    
+        <div class="search-option">
+            <h2>Scan Plate</h2>
+            <p>Choose how you want to scan the plate:</p>
+            <button onclick="uploadFile()">Upload File</button>
+            <button onclick="openCamera()">Scan with Camera</button>
+            <video id="cameraInput" autoplay style="display: none; width: 100%; max-width: 400px; border: 2px solid #007bff; margin-top: 10px;"></video>
+            <button id="captureButton" onclick="captureImage()" style="display: none;">Capture</button>
+        </div>
+    </main>
+    
+    <div id="resultSection" class="details-section" style="display: none;">
+        <h2>Bus Details</h2>
+        <p id="resultText"></p>
+    </div>
+    
+
+    <script src="plate.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/tesseract.js@2.1.1/dist/tesseract.min.js"></script>
+
+</body>
+</html>
