@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>All Bus Details</title>
+    <link rel="stylesheet" href="busdetails.css">
+    <link rel="icon" href="../image/singleLogo_gehu.jpg" type="image/icon type">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-left">
+            <a href="https://www.gehu.ac.in">
+                <img src="../image/logo_gehu.jpg" alt="College Logo" class="logo">
+            </a>
+            <h1>Bus Details</h1>
+        </div>
+        <nav class="header-right">
+            <a href="../html.html" class="home-link">Home</a>
+        </nav>
+    </header>
+
+    <!-- Main Section -->
+    <main>
+        <div class="filter-section">
+            <div class="form-group">
+                <label for="route">Route</label>
+                <div class="dropdown-container">
+                    <input type="text" id="route" placeholder="Select or enter route" readonly>
+                    <div id="routeDropdown" class="dropdown-content">
+                        <div class="dropdown-scroll">
+                            <div class="dropdown-option">GasGodam Road</div>
+                            <div class="dropdown-option">Pilikothi Road</div>
+                            <div class="dropdown-option">Nawabi Road</div>
+                            <div class="dropdown-option">KAMLUVAGANJA ROAD</div>
+                            <div class="dropdown-option">LAMACHAUR BY FATEHPUR</div>
+                            <div class="dropdown-option">LAMACHAUD ROAD</div>
+                            <div class="dropdown-option">KATGHARIYA ROAD</div>
+                            <div class="dropdown-option">RTO ROAD</div>
+                            <div class="dropdown-option">LALDATH ROAD</div>
+                            <div class="dropdown-option">RAMPUR ROAD</div>
+                            <div class="dropdown-option">UNCHAPUL ROAD</div>
+                            <div class="dropdown-option">CHAUFULA ROAD</div>
+                            <div class="dropdown-option">PANCHAKKI ROAD</div>
+                            <div class="dropdown-option">MAIN ROAD / JYOLIKOTE ROAD</div>
+                            <div class="dropdown-option">BHAGWANPUR ROAD</div>
+                            <div class="dropdown-option">BHAGWANPUR / BLOCK ROAD</div>
+                            <div class="dropdown-option">GAULAPAR ROAD</div>
+                            <div class="dropdown-option">GAULAPAR / KATHGODAM ROAD</div>
+                            <div class="dropdown-option">NAGLA LALKUAN</div>
+                            <div class="dropdown-option">CAR ROAD</div>
+                            <div class="dropdown-option">BAREILLY ROAD</div>
+                            <div class="dropdown-option">NAINITAL ROAD</div>
+                            <div class="dropdown-option">BHOWALI ROAD</div>
+                            <div class="dropdown-option">MAIN ROAD</div>
+                            <div class="dropdown-option">MUKHANI ROAD</div>
+                            <div class="dropdown-option">NAKUCHIYATAL ROAD</div>
+                            <div class="dropdown-option">BHIMTAL ROAD</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <label for="dayFilter">Filter by Day:</label>
+            <select id="dayFilter">
+                <option value="" disabled selected>Select Day</option>
+                <option value="Monday">Monday</option>
+                <option value="Tuesday">Tuesday</option>
+                <option value="Wednesday">Wednesday</option>
+                <option value="Thursday">Thursday</option>
+                <option value="Friday">Friday</option>
+                <option value="working day">Working Day</option>
+            </select>
+
+            <button id="filterbutton" onclick="applyFilters()">Apply Filters</button>
+        </div>
+
+        <div id="busDetailsSection" class="details-container"></div>
+        <div id="results" class="details-container"></div>
+    </main>
+
+    <script src="busdetails.js"></script>
+</body>
+</html>
