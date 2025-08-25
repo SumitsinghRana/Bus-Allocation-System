@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search by Place</title>
+    <link rel="stylesheet" href="searchbyplace.css">
+    <link rel="icon" href="../image/singleLogo_gehu.jpg" type="image/icon type">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-left">
+            <a href="https://www.gehu.ac.in">
+                <img src="../image/logo_gehu.jpg" alt="College Logo" class="logo">
+            </a>
+            <h1>Search by Place</h1>
+        </div>
+        <nav class="header-right">
+            <a href="../html.html" class="home-link">Home</a>
+        </nav>
+    </header>
+
+    <main class="search-place-section">
+        <div class="search-container">
+            <div class="search-form">
+                <div class="form-group">
+                    <label for="from">From</label>
+                    <div class="input-container">
+                        <span class="icon">🚌</span>
+                        <input type="text" id="from" placeholder="Enter starting point">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="to">To</label>
+                    <div class="input-container">
+                        <span class="icon">&#x1F4CD;</span>
+                        <input type="text" id="to" placeholder="Enter destination">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="day">Day</label>
+                    <select id="day">
+                        <option value="" disabled selected>Select a day</option>
+                        <option value="Monday">Monday</option>
+                        <option value="Tuesday">Tuesday</option>
+                        <option value="Wednesday">Wednesday</option>
+                        <option value="Thursday">Thursday</option>
+                        <option value="Friday">Friday</option>
+                        <option value="working day">Working day</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="time">Time</label>
+                    <select id="time">
+                        <option value="" disabled selected>Select time</option>
+                        <option value="morning">Morning</option>
+                        <option value="halfday">Half Day</option>
+                        <option value="fullday">Full Day</option>
+                    </select>
+                </div>
+                <button class="search-button">Search</button>
+            </div>
+        </div>    
+    </main>
+    <div id="resultSection" class="details-section" style="display: none;">
+        <h2>Bus Details</h2>
+        <div id="resultText"></div>
+    </div>
+    
+    <script src="place.js"></script>
+</body>
+</html>

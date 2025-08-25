@@ -1,0 +1,278 @@
+/* General Reset */
+body, html {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header Styling */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;
+    color: white;
+    padding: 0.5em 2em;
+    height: 60px;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+}
+
+.logo {
+    width: 150px;
+    margin-right: 1em;
+}
+
+h1 {
+    font-size: 1.5em;
+    margin: 0;
+}
+
+.home-link {
+    text-decoration: none;
+    color: white;
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+.home-link:hover {
+    color: #007bff;
+}
+
+/* Background Image */
+.search-place-section {
+    background: url('../image/bgforsearchbyplace.jpg') no-repeat center center/cover;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Search Form Container */
+.search-container {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 2em;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    max-width: 800px;
+    width: 100%;
+}
+
+/* Search Form */
+.search-form {
+    display: flex;
+    gap: 1.5em;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* Form Group Container */
+.form-group {
+    flex: 1;
+    min-width: 45%;
+    margin-bottom: 1.5em;
+}
+
+/* Input Container */
+.input-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+/* Results Container */
+.results-container {
+    margin-top: 2em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 10px;
+    background-color: rgba(240, 248, 255, 0.9); /* Light blue */
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    justify-content: flex-start;
+}
+
+/* Bus Details Styling */
+.bus-details {
+    flex: 1 1 calc(33.33% - 15px);
+    background: linear-gradient(135deg, #f0fcff, #cbeefd); /* Matching gradient */
+    padding: 1em;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    text-align: left;
+    margin-bottom: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.bus-details:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2);
+}
+
+.bus-details p {
+    margin: 0.5em 0;
+    font-size: 1em;
+    color: #333;
+}
+
+.bus-details p strong {
+    color: #007bff;
+}
+
+/* Input Field Styling */
+input {
+    width: 100%;
+    padding: 0.8em;
+    padding-left: 40px; /* Space for the icon */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Focus Glow Effect for Input Fields */
+input:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 8px rgba(0, 123, 255, 0.5);
+    outline: none;
+}
+
+/* Icon Styling for Inputs */
+.icon {
+    position: absolute;
+    left: 10px;
+    width: 24px;
+    height: 24px;
+    pointer-events: none;
+}
+
+/* Placeholder Styling */
+input::placeholder {
+    color: #bbb;
+}
+
+input:focus::placeholder {
+    color: transparent;
+}
+
+/* Dropdown and Button Styling */
+select, button {
+    width: 100%;
+    padding: 0.8em;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+/* Search Button Styling */
+.search-button {
+    flex: 1;
+    background: linear-gradient(135deg, #4db8ff, #004d99); /* Updated gradient */
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s ease, background 0.3s ease;
+    padding: 0.8em;
+}
+
+.search-button:hover {
+    background: linear-gradient(135deg, #004d99, #4db8ff);
+    transform: translateY(-3px);
+}
+
+/* Error Styling */
+.error {
+    color: red;
+    font-weight: bold;
+}
+
+#resultSection {
+    display: flex;
+    flex-direction: column; 
+    align-items: center; /* Center-aligns the card */
+    margin: 20px auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    background-color: rgba(240, 248, 255, 0.9); /* Light blue background */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+    max-width: 800px;
+}
+
+#resultSection h2 {
+    font-size: 2em;
+    color: #007bff;
+    margin-bottom: 1em;
+    text-align: center;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.2);
+}
+
+#resultText {
+    display: flex;
+    flex-direction: column; /* Single card layout */
+    align-items: stretch; /* Aligns card to fill available width */
+    gap: 20px; /* Adds spacing between results if necessary */
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+}
+
+/* Styling for Single Result Card */
+.bus-details {
+    background: linear-gradient(135deg, #ffffff, #f0f9ff); /* Light gradient */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Light shadow for depth */
+    border: 1px solid #ddd;
+    text-align: left;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth hover effects */
+    margin: 0 auto; /* Center the card */
+    max-width: 700px; /* Constrain card width for readability */
+    box-sizing: border-box; /* Ensure padding doesn't affect size */
+}
+
+/* Card Hover Effect */
+.bus-details:hover {
+    transform: translateY(-5px); /* Slight lift on hover */
+    box-shadow: 0 6px 10px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+/* Text Content in Card */
+.bus-details p {
+    margin: 10px 0;
+    font-size: 1em;
+    color: #333;
+    line-height: 1.4em;
+}
+
+.bus-details p strong {
+    color: #007bff;
+    font-weight: bold;
+}
+
+/* Responsive Design for Smaller Screens */
+@media (max-width: 768px) {
+    #resultSection {
+        padding: 15px;
+    }
+
+    .bus-details {
+        max-width: 90%; /* Adjust for smaller screen sizes */
+    }
+}
+
+@media (max-width: 480px) {
+    #resultSection h2 {
+        font-size: 1.5em; /* Adjust title font size */
+    }
+
+    .bus-details p {
+        font-size: 0.9em; /* Adjust text size for readability */
+    }
+}
+
